@@ -1,30 +1,57 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T22:13:50.396188-07:00",
+    "generated_at": "2026-11-30T10:50:07.638310-07:00",
     "timezone": "America/Phoenix",
-    "range_start": "2026-11-23",
-    "range_end": "2026-12-29",
-    "total_events": 864,
+    "range_start": "2026-11-30",
+    "range_end": "2026-12-30",
+    "total_events": 850,
     "calendars_synced": 2
   },
   "today": {
-    "date": "2026-11-29",
-    "display_date": "Sunday, November 29",
-    "events": []
+    "date": "2026-11-30",
+    "display_date": "Monday, November 30",
+    "events": [
+      {
+        "id": "4vv5mirtsid1h5l6dhq9",
+        "title": "MANDATORIES",
+        "start_time": "5:30 AM",
+        "end_time": "7 AM",
+        "start_iso": "2026-11-30T05:30:00",
+        "end_iso": "2026-11-30T07:00:00",
+        "location": null,
+        "category": "personal",
+        "color": "var(--accent-sage)",
+        "top_percent": 3.3,
+        "height_percent": 10.0
+      },
+      {
+        "id": "7li5vjvkc7oal3dgjt8l",
+        "title": "CHC w/ Sherri",
+        "start_time": "8 AM",
+        "end_time": "3 PM",
+        "start_iso": "2026-11-30T08:00:00",
+        "end_iso": "2026-11-30T15:00:00",
+        "location": null,
+        "category": "clinical",
+        "color": "var(--accent-teal)",
+        "top_percent": 20.0,
+        "height_percent": 46.7
+      }
+    ]
   },
   "week": {
     "monday": {
-      "date": "2026-11-23",
-      "display_date": "Nov 23",
-      "is_today": false,
+      "date": "2026-11-30",
+      "display_date": "Nov 30",
+      "is_today": true,
       "events": [
         {
           "id": "4vv5mirtsid1h5l6dhq9",
           "title": "MANDATORIES",
           "start_time": "5:30 AM",
           "end_time": "7 AM",
-          "start_iso": "2026-11-23T05:30:00",
-          "end_iso": "2026-11-23T07:00:00",
+          "start_iso": "2026-11-30T05:30:00",
+          "end_iso": "2026-11-30T07:00:00",
           "location": null,
           "category": "personal",
           "color": "var(--accent-sage)",
@@ -36,32 +63,19 @@
           "title": "CHC w/ Sherri",
           "start_time": "8 AM",
           "end_time": "3 PM",
-          "start_iso": "2026-11-23T08:00:00",
-          "end_iso": "2026-11-23T15:00:00",
+          "start_iso": "2026-11-30T08:00:00",
+          "end_iso": "2026-11-30T15:00:00",
           "location": null,
           "category": "clinical",
           "color": "var(--accent-teal)",
           "top_percent": 20.0,
           "height_percent": 46.7
-        },
-        {
-          "id": "040000008200E00074C5",
-          "title": "NIMH grant - Meeting",
-          "start_time": "3 PM",
-          "end_time": "4 PM",
-          "start_iso": "2026-11-23T15:00:00",
-          "end_iso": "2026-11-23T16:00:00",
-          "location": "My Zoom Room:",
-          "category": "meeting",
-          "color": "var(--accent-gold)",
-          "top_percent": 66.7,
-          "height_percent": 6.7
         }
       ]
     },
     "tuesday": {
-      "date": "2026-11-24",
-      "display_date": "Nov 24",
+      "date": "2026-12-01",
+      "display_date": "Dec 01",
       "is_today": false,
       "events": [
         {
@@ -69,8 +83,8 @@
           "title": "MANDATORIES",
           "start_time": "5:30 AM",
           "end_time": "7 AM",
-          "start_iso": "2026-11-24T05:30:00",
-          "end_iso": "2026-11-24T07:00:00",
+          "start_iso": "2026-12-01T05:30:00",
+          "end_iso": "2026-12-01T07:00:00",
           "location": null,
           "category": "personal",
           "color": "var(--accent-sage)",
@@ -78,12 +92,25 @@
           "height_percent": 10.0
         },
         {
+          "id": "1lr8lhsljvl025ub26tl",
+          "title": "SOUP with Stephanie",
+          "start_time": "8 AM",
+          "end_time": "9 AM",
+          "start_iso": "2026-12-01T08:00:00",
+          "end_iso": "2026-12-01T09:00:00",
+          "location": null,
+          "category": "default",
+          "color": "var(--text-secondary)",
+          "top_percent": 20.0,
+          "height_percent": 6.7
+        },
+        {
           "id": "5mgncqqtko1qo6k468ms",
           "title": "INTERNSHIP Facilitation - TEAMS LINK",
           "start_time": "10 AM",
           "end_time": "11:30 AM",
-          "start_iso": "2026-11-24T10:00:00",
-          "end_iso": "2026-11-24T11:30:00",
+          "start_iso": "2026-12-01T10:00:00",
+          "end_iso": "2026-12-01T11:30:00",
           "location": null,
           "category": "default",
           "color": "var(--text-secondary)",
@@ -95,8 +122,8 @@
           "title": "FCC",
           "start_time": "2:45 PM",
           "end_time": "6:15 PM",
-          "start_iso": "2026-11-24T14:45:00",
-          "end_iso": "2026-11-24T18:15:00",
+          "start_iso": "2026-12-01T14:45:00",
+          "end_iso": "2026-12-01T18:15:00",
           "location": null,
           "category": "default",
           "color": "var(--text-secondary)",
@@ -108,8 +135,8 @@
           "title": "Wellness PSI: Counseling - Zoom Link Included",
           "start_time": "5 PM",
           "end_time": "6 PM",
-          "start_iso": "2026-11-24T17:00:00",
-          "end_iso": "2026-11-24T18:00:00",
+          "start_iso": "2026-12-01T17:00:00",
+          "end_iso": "2026-12-01T18:00:00",
           "location": "https://us02web.zoom.us/j/9876058380?pwd=ZTJQTjI3QWo4UVhsMm5QYUtTL0Rydz09",
           "category": "default",
           "color": "var(--text-secondary)",
@@ -119,8 +146,8 @@
       ]
     },
     "wednesday": {
-      "date": "2026-11-25",
-      "display_date": "Nov 25",
+      "date": "2026-12-02",
+      "display_date": "Dec 02",
       "is_today": false,
       "events": [
         {
@@ -128,8 +155,8 @@
           "title": "MANDATORIES",
           "start_time": "5:30 AM",
           "end_time": "7 AM",
-          "start_iso": "2026-11-25T05:30:00",
-          "end_iso": "2026-11-25T07:00:00",
+          "start_iso": "2026-12-02T05:30:00",
+          "end_iso": "2026-12-02T07:00:00",
           "location": null,
           "category": "personal",
           "color": "var(--accent-sage)",
@@ -141,8 +168,8 @@
           "title": "CT H",
           "start_time": "7:30 AM",
           "end_time": "8:30 AM",
-          "start_iso": "2026-11-25T07:30:00",
-          "end_iso": "2026-11-25T08:30:00",
+          "start_iso": "2026-12-02T07:30:00",
+          "end_iso": "2026-12-02T08:30:00",
           "location": null,
           "category": "default",
           "color": "var(--text-secondary)",
@@ -154,8 +181,8 @@
           "title": "INTERNSHIP Facilitation - TEAMS LINK",
           "start_time": "8:30 AM",
           "end_time": "10 AM",
-          "start_iso": "2026-11-25T08:30:00",
-          "end_iso": "2026-11-25T10:00:00",
+          "start_iso": "2026-12-02T08:30:00",
+          "end_iso": "2026-12-02T10:00:00",
           "location": null,
           "category": "default",
           "color": "var(--text-secondary)",
@@ -167,8 +194,8 @@
           "title": "PROF Grant Sync UP meeting",
           "start_time": "11 AM",
           "end_time": "12 PM",
-          "start_iso": "2026-11-25T11:00:00",
-          "end_iso": "2026-11-25T12:00:00",
+          "start_iso": "2026-12-02T11:00:00",
+          "end_iso": "2026-12-02T12:00:00",
           "location": "My Zoom Room: https://udenver.zoom.us/j/8985855947",
           "category": "meeting",
           "color": "var(--accent-gold)",
@@ -180,8 +207,8 @@
           "title": "EPS 621 - Marriage\\, Family\\, and Relationship Counseling",
           "start_time": "12:45 PM",
           "end_time": "2:30 PM",
-          "start_iso": "2026-11-25T12:45:00",
-          "end_iso": "2026-11-25T14:30:00",
+          "start_iso": "2026-12-02T12:45:00",
+          "end_iso": "2026-12-02T14:30:00",
           "location": null,
           "category": "class",
           "color": "var(--text-muted)",
@@ -189,38 +216,12 @@
           "height_percent": 11.7
         },
         {
-          "id": "6ive17gg6gje92opjec5",
-          "title": "CT:SRL",
-          "start_time": "3 PM",
-          "end_time": "4 PM",
-          "start_iso": "2026-11-25T15:00:00",
-          "end_iso": "2026-11-25T16:00:00",
-          "location": null,
-          "category": "default",
-          "color": "var(--text-secondary)",
-          "top_percent": 66.7,
-          "height_percent": 6.7
-        },
-        {
-          "id": "48r41i098cbu3vrakcv9",
-          "title": "CT: ST",
-          "start_time": "4 PM",
-          "end_time": "5 PM",
-          "start_iso": "2026-11-25T16:00:00",
-          "end_iso": "2026-11-25T17:00:00",
-          "location": null,
-          "category": "default",
-          "color": "var(--text-secondary)",
-          "top_percent": 73.3,
-          "height_percent": 6.7
-        },
-        {
           "id": "3tug4c9s8on5tmrg72oc",
           "title": "EPS 699 - EPS 669 - CRISIS TRAUMA & DISASTER COUNSELING",
           "start_time": "4 PM",
           "end_time": "6:30 PM",
-          "start_iso": "2026-11-25T16:00:00",
-          "end_iso": "2026-11-25T18:30:00",
+          "start_iso": "2026-12-02T16:00:00",
+          "end_iso": "2026-12-02T18:30:00",
           "location": null,
           "category": "class",
           "color": "var(--text-muted)",
@@ -230,8 +231,8 @@
       ]
     },
     "thursday": {
-      "date": "2026-11-26",
-      "display_date": "Nov 26",
+      "date": "2026-12-03",
+      "display_date": "Dec 03",
       "is_today": false,
       "events": [
         {
@@ -239,8 +240,8 @@
           "title": "MANDATORIES",
           "start_time": "5:30 AM",
           "end_time": "7 AM",
-          "start_iso": "2026-11-26T05:30:00",
-          "end_iso": "2026-11-26T07:00:00",
+          "start_iso": "2026-12-03T05:30:00",
+          "end_iso": "2026-12-03T07:00:00",
           "location": null,
           "category": "personal",
           "color": "var(--accent-sage)",
@@ -252,8 +253,8 @@
           "title": "supervision",
           "start_time": "12 PM",
           "end_time": "1 PM",
-          "start_iso": "2026-11-26T12:00:00",
-          "end_iso": "2026-11-26T13:00:00",
+          "start_iso": "2026-12-03T12:00:00",
+          "end_iso": "2026-12-03T13:00:00",
           "location": null,
           "category": "meeting",
           "color": "var(--accent-gold)",
@@ -265,8 +266,8 @@
           "title": "FCC",
           "start_time": "2:45 PM",
           "end_time": "6:15 PM",
-          "start_iso": "2026-11-26T14:45:00",
-          "end_iso": "2026-11-26T18:15:00",
+          "start_iso": "2026-12-03T14:45:00",
+          "end_iso": "2026-12-03T18:15:00",
           "location": null,
           "category": "default",
           "color": "var(--text-secondary)",
@@ -276,8 +277,8 @@
       ]
     },
     "friday": {
-      "date": "2026-11-27",
-      "display_date": "Nov 27",
+      "date": "2026-12-04",
+      "display_date": "Dec 04",
       "is_today": false,
       "events": [
         {
@@ -285,8 +286,8 @@
           "title": "MANDATORIES",
           "start_time": "5:30 AM",
           "end_time": "7 AM",
-          "start_iso": "2026-11-27T05:30:00",
-          "end_iso": "2026-11-27T07:00:00",
+          "start_iso": "2026-12-04T05:30:00",
+          "end_iso": "2026-12-04T07:00:00",
           "location": null,
           "category": "personal",
           "color": "var(--accent-sage)",
@@ -298,8 +299,8 @@
           "title": "FCC",
           "start_time": "1:45 PM",
           "end_time": "5:15 PM",
-          "start_iso": "2026-11-27T13:45:00",
-          "end_iso": "2026-11-27T17:15:00",
+          "start_iso": "2026-12-04T13:45:00",
+          "end_iso": "2026-12-04T17:15:00",
           "location": null,
           "category": "default",
           "color": "var(--text-secondary)",
@@ -311,8 +312,8 @@
           "title": "CLIENT SESSION: ST",
           "start_time": "2 PM",
           "end_time": "3 PM",
-          "start_iso": "2026-11-27T14:00:00",
-          "end_iso": "2026-11-27T15:00:00",
+          "start_iso": "2026-12-04T14:00:00",
+          "end_iso": "2026-12-04T15:00:00",
           "location": null,
           "category": "clinical",
           "color": "var(--accent-teal)",
@@ -322,51 +323,19 @@
       ]
     },
     "saturday": {
-      "date": "2026-11-28",
-      "display_date": "Nov 28",
+      "date": "2026-12-05",
+      "display_date": "Dec 05",
       "is_today": false,
       "events": []
     },
     "sunday": {
-      "date": "2026-11-29",
-      "display_date": "Nov 29",
-      "is_today": true,
+      "date": "2026-12-06",
+      "display_date": "Dec 06",
+      "is_today": false,
       "events": []
     }
   },
   "upcoming": [
-    {
-      "id": "4vv5mirtsid1h5l6dhq9",
-      "title": "MANDATORIES",
-      "start_time": "5:30 AM",
-      "end_time": "7 AM",
-      "start_iso": "2026-11-30T05:30:00",
-      "end_iso": "2026-11-30T07:00:00",
-      "location": null,
-      "category": "personal",
-      "color": "var(--accent-sage)",
-      "top_percent": 3.3,
-      "height_percent": 10.0,
-      "date": "2026-11-30",
-      "display_date": "Mon, Nov 30",
-      "days_until": 1
-    },
-    {
-      "id": "7li5vjvkc7oal3dgjt8l",
-      "title": "CHC w/ Sherri",
-      "start_time": "8 AM",
-      "end_time": "3 PM",
-      "start_iso": "2026-11-30T08:00:00",
-      "end_iso": "2026-11-30T15:00:00",
-      "location": null,
-      "category": "clinical",
-      "color": "var(--accent-teal)",
-      "top_percent": 20.0,
-      "height_percent": 46.7,
-      "date": "2026-11-30",
-      "display_date": "Mon, Nov 30",
-      "days_until": 1
-    },
     {
       "id": "4vv5mirtsid1h5l6dhq9",
       "title": "MANDATORIES",
@@ -381,7 +350,7 @@
       "height_percent": 10.0,
       "date": "2026-12-01",
       "display_date": "Tue, Dec 01",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "1lr8lhsljvl025ub26tl",
@@ -397,7 +366,7 @@
       "height_percent": 6.7,
       "date": "2026-12-01",
       "display_date": "Tue, Dec 01",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "5mgncqqtko1qo6k468ms",
@@ -413,7 +382,7 @@
       "height_percent": 10.0,
       "date": "2026-12-01",
       "display_date": "Tue, Dec 01",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "3ep2oshnbsoupuvhdtjl",
@@ -429,7 +398,7 @@
       "height_percent": 23.3,
       "date": "2026-12-01",
       "display_date": "Tue, Dec 01",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "73hn56b9fne1i455tst3",
@@ -445,7 +414,7 @@
       "height_percent": 6.7,
       "date": "2026-12-01",
       "display_date": "Tue, Dec 01",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "4vv5mirtsid1h5l6dhq9",
@@ -461,7 +430,7 @@
       "height_percent": 10.0,
       "date": "2026-12-02",
       "display_date": "Wed, Dec 02",
-      "days_until": 3
+      "days_until": 2
     },
     {
       "id": "039n05qo839m5lavdkfc",
@@ -477,7 +446,7 @@
       "height_percent": 6.7,
       "date": "2026-12-02",
       "display_date": "Wed, Dec 02",
-      "days_until": 3
+      "days_until": 2
     },
     {
       "id": "44ggol3f5tgtepvqk819",
@@ -493,7 +462,39 @@
       "height_percent": 10.0,
       "date": "2026-12-02",
       "display_date": "Wed, Dec 02",
-      "days_until": 3
+      "days_until": 2
+    },
+    {
+      "id": "040000008200E00074C5",
+      "title": "PROF Grant Sync UP meeting",
+      "start_time": "11 AM",
+      "end_time": "12 PM",
+      "start_iso": "2026-12-02T11:00:00",
+      "end_iso": "2026-12-02T12:00:00",
+      "location": "My Zoom Room: https://udenver.zoom.us/j/8985855947",
+      "category": "meeting",
+      "color": "var(--accent-gold)",
+      "top_percent": 40.0,
+      "height_percent": 6.7,
+      "date": "2026-12-02",
+      "display_date": "Wed, Dec 02",
+      "days_until": 2
+    },
+    {
+      "id": "3u9h96k3v4urkq56vr4i",
+      "title": "EPS 621 - Marriage\\, Family\\, and Relationship Counseling",
+      "start_time": "12:45 PM",
+      "end_time": "2:30 PM",
+      "start_iso": "2026-12-02T12:45:00",
+      "end_iso": "2026-12-02T14:30:00",
+      "location": null,
+      "category": "class",
+      "color": "var(--text-muted)",
+      "top_percent": 51.7,
+      "height_percent": 11.7,
+      "date": "2026-12-02",
+      "display_date": "Wed, Dec 02",
+      "days_until": 2
     }
   ]
 }
