@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T07:53:53.434120-07:00",
+    "generated_at": "2026-12-06T16:45:03.397529-07:00",
     "timezone": "America/Phoenix",
     "range_start": "2026-11-30",
     "range_end": "2027-01-05",
-    "total_events": 864,
+    "total_events": 865,
     "calendars_synced": 2
   },
   "today": {
@@ -352,6 +352,22 @@
       "days_until": 1
     },
     {
+      "id": "610rl3m6tafnqkmgpd60",
+      "title": "Call NAU registrar",
+      "start_time": "8 AM",
+      "end_time": "9 AM",
+      "start_iso": "2026-12-07T08:00:00",
+      "end_iso": "2026-12-07T09:00:00",
+      "location": null,
+      "category": "default",
+      "color": "var(--text-secondary)",
+      "top_percent": 20.0,
+      "height_percent": 6.7,
+      "date": "2026-12-07",
+      "display_date": "Mon, Dec 07",
+      "days_until": 1
+    },
+    {
       "id": "7li5vjvkc7oal3dgjt8l",
       "title": "CHC w/ Sherri",
       "start_time": "8 AM",
@@ -475,22 +491,6 @@
       "color": "var(--accent-gold)",
       "top_percent": 40.0,
       "height_percent": 6.7,
-      "date": "2026-12-09",
-      "display_date": "Wed, Dec 09",
-      "days_until": 3
-    },
-    {
-      "id": "3a1kata1mdt9krmkc1ld",
-      "title": "FCC holiday party",
-      "start_time": "12 PM",
-      "end_time": "2 PM",
-      "start_iso": "2026-12-09T12:00:00",
-      "end_iso": "2026-12-09T14:00:00",
-      "location": null,
-      "category": "default",
-      "color": "var(--text-secondary)",
-      "top_percent": 46.7,
-      "height_percent": 13.3,
       "date": "2026-12-09",
       "display_date": "Wed, Dec 09",
       "days_until": 3
