@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T21:55:23.461389-07:00",
+    "generated_at": "2026-12-06T07:53:53.434120-07:00",
     "timezone": "America/Phoenix",
     "range_start": "2026-11-30",
-    "range_end": "2027-01-04",
-    "total_events": 861,
+    "range_end": "2027-01-05",
+    "total_events": 864,
     "calendars_synced": 2
   },
   "today": {
-    "date": "2026-12-05",
-    "display_date": "Saturday, December 05",
+    "date": "2026-12-06",
+    "display_date": "Sunday, December 06",
     "events": []
   },
   "week": {
@@ -324,13 +324,13 @@
     "saturday": {
       "date": "2026-12-05",
       "display_date": "Dec 05",
-      "is_today": true,
+      "is_today": false,
       "events": []
     },
     "sunday": {
       "date": "2026-12-06",
       "display_date": "Dec 06",
-      "is_today": false,
+      "is_today": true,
       "events": []
     }
   },
@@ -349,7 +349,7 @@
       "height_percent": 10.0,
       "date": "2026-12-07",
       "display_date": "Mon, Dec 07",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "7li5vjvkc7oal3dgjt8l",
@@ -365,7 +365,7 @@
       "height_percent": 46.7,
       "date": "2026-12-07",
       "display_date": "Mon, Dec 07",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "4vv5mirtsid1h5l6dhq9",
@@ -381,7 +381,7 @@
       "height_percent": 10.0,
       "date": "2026-12-08",
       "display_date": "Tue, Dec 08",
-      "days_until": 3
+      "days_until": 2
     },
     {
       "id": "3ep2oshnbsoupuvhdtjl",
@@ -397,7 +397,7 @@
       "height_percent": 23.3,
       "date": "2026-12-08",
       "display_date": "Tue, Dec 08",
-      "days_until": 3
+      "days_until": 2
     },
     {
       "id": "73hn56b9fne1i455tst3",
@@ -413,7 +413,7 @@
       "height_percent": 6.7,
       "date": "2026-12-08",
       "display_date": "Tue, Dec 08",
-      "days_until": 3
+      "days_until": 2
     },
     {
       "id": "4vv5mirtsid1h5l6dhq9",
@@ -429,7 +429,7 @@
       "height_percent": 10.0,
       "date": "2026-12-09",
       "display_date": "Wed, Dec 09",
-      "days_until": 4
+      "days_until": 3
     },
     {
       "id": "039n05qo839m5lavdkfc",
@@ -445,7 +445,7 @@
       "height_percent": 6.7,
       "date": "2026-12-09",
       "display_date": "Wed, Dec 09",
-      "days_until": 4
+      "days_until": 3
     },
     {
       "id": "040000008200E00074C5",
@@ -461,7 +461,7 @@
       "height_percent": 4,
       "date": "2026-12-09",
       "display_date": "Wed, Dec 09",
-      "days_until": 4
+      "days_until": 3
     },
     {
       "id": "040000008200E00074C5",
@@ -477,7 +477,7 @@
       "height_percent": 6.7,
       "date": "2026-12-09",
       "display_date": "Wed, Dec 09",
-      "days_until": 4
+      "days_until": 3
     },
     {
       "id": "3a1kata1mdt9krmkc1ld",
@@ -493,7 +493,7 @@
       "height_percent": 13.3,
       "date": "2026-12-09",
       "display_date": "Wed, Dec 09",
-      "days_until": 4
+      "days_until": 3
     }
   ]
 }
