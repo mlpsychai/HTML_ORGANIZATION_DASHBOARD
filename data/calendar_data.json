@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T22:54:47.364206-07:00",
+    "generated_at": "2026-12-08T10:27:55.769207-07:00",
     "timezone": "America/Phoenix",
     "range_start": "2026-12-07",
-    "range_end": "2027-01-06",
-    "total_events": 855,
+    "range_end": "2027-01-07",
+    "total_events": 859,
     "calendars_synced": 2
   },
   "today": {
-    "date": "2026-12-07",
-    "display_date": "Monday, December 07",
+    "date": "2026-12-08",
+    "display_date": "Tuesday, December 08",
     "events": [
       {
         "id": "4vv5mirtsid1h5l6dhq9",
         "title": "MANDATORIES",
         "start_time": "5:30 AM",
         "end_time": "7 AM",
-        "start_iso": "2026-12-07T05:30:00",
-        "end_iso": "2026-12-07T07:00:00",
+        "start_iso": "2026-12-08T05:30:00",
+        "end_iso": "2026-12-08T07:00:00",
         "location": null,
         "category": "personal",
         "color": "var(--accent-sage)",
@@ -25,29 +25,29 @@
         "height_percent": 10.0
       },
       {
-        "id": "7li5vjvkc7oal3dgjt8l",
-        "title": "CHC w/ Sherri",
-        "start_time": "8 AM",
-        "end_time": "3 PM",
-        "start_iso": "2026-12-07T08:00:00",
-        "end_iso": "2026-12-07T15:00:00",
-        "location": null,
-        "category": "clinical",
-        "color": "var(--accent-teal)",
-        "top_percent": 20.0,
-        "height_percent": 46.7
-      },
-      {
-        "id": "610rl3m6tafnqkmgpd60",
-        "title": "Call NAU registrar",
-        "start_time": "8 AM",
-        "end_time": "9 AM",
-        "start_iso": "2026-12-07T08:00:00",
-        "end_iso": "2026-12-07T09:00:00",
+        "id": "3ep2oshnbsoupuvhdtjl",
+        "title": "FCC",
+        "start_time": "2:45 PM",
+        "end_time": "6:15 PM",
+        "start_iso": "2026-12-08T14:45:00",
+        "end_iso": "2026-12-08T18:15:00",
         "location": null,
         "category": "default",
         "color": "var(--text-secondary)",
-        "top_percent": 20.0,
+        "top_percent": 65.0,
+        "height_percent": 23.3
+      },
+      {
+        "id": "73hn56b9fne1i455tst3",
+        "title": "Wellness PSI: Counseling - Zoom Link Included",
+        "start_time": "5 PM",
+        "end_time": "6 PM",
+        "start_iso": "2026-12-08T17:00:00",
+        "end_iso": "2026-12-08T18:00:00",
+        "location": "https://us02web.zoom.us/j/9876058380?pwd=ZTJQTjI3QWo4UVhsMm5QYUtTL0Rydz09",
+        "category": "default",
+        "color": "var(--text-secondary)",
+        "top_percent": 80.0,
         "height_percent": 6.7
       }
     ]
@@ -56,7 +56,7 @@
     "monday": {
       "date": "2026-12-07",
       "display_date": "Dec 07",
-      "is_today": true,
+      "is_today": false,
       "events": [
         {
           "id": "4vv5mirtsid1h5l6dhq9",
@@ -72,19 +72,6 @@
           "height_percent": 10.0
         },
         {
-          "id": "7li5vjvkc7oal3dgjt8l",
-          "title": "CHC w/ Sherri",
-          "start_time": "8 AM",
-          "end_time": "3 PM",
-          "start_iso": "2026-12-07T08:00:00",
-          "end_iso": "2026-12-07T15:00:00",
-          "location": null,
-          "category": "clinical",
-          "color": "var(--accent-teal)",
-          "top_percent": 20.0,
-          "height_percent": 46.7
-        },
-        {
           "id": "610rl3m6tafnqkmgpd60",
           "title": "Call NAU registrar",
           "start_time": "8 AM",
@@ -96,13 +83,26 @@
           "color": "var(--text-secondary)",
           "top_percent": 20.0,
           "height_percent": 6.7
+        },
+        {
+          "id": "7li5vjvkc7oal3dgjt8l",
+          "title": "CHC w/ Sherri",
+          "start_time": "8 AM",
+          "end_time": "3 PM",
+          "start_iso": "2026-12-07T08:00:00",
+          "end_iso": "2026-12-07T15:00:00",
+          "location": null,
+          "category": "clinical",
+          "color": "var(--accent-teal)",
+          "top_percent": 20.0,
+          "height_percent": 46.7
         }
       ]
     },
     "tuesday": {
       "date": "2026-12-08",
       "display_date": "Dec 08",
-      "is_today": false,
+      "is_today": true,
       "events": [
         {
           "id": "4vv5mirtsid1h5l6dhq9",
@@ -229,19 +229,6 @@
           "height_percent": 11.7
         },
         {
-          "id": "040000008200E00074C5",
-          "title": "NIMH Grant",
-          "start_time": "3 PM",
-          "end_time": "4 PM",
-          "start_iso": "2026-12-09T15:00:00",
-          "end_iso": "2026-12-09T16:00:00",
-          "location": "My Zoom Room:",
-          "category": "default",
-          "color": "var(--text-secondary)",
-          "top_percent": 66.7,
-          "height_percent": 6.7
-        },
-        {
           "id": "72h81rsriog1r7d2eb8g",
           "title": "NIMH Grant meeting",
           "start_time": "3 PM",
@@ -251,6 +238,19 @@
           "location": null,
           "category": "meeting",
           "color": "var(--accent-gold)",
+          "top_percent": 66.7,
+          "height_percent": 6.7
+        },
+        {
+          "id": "040000008200E00074C5",
+          "title": "NIMH Grant",
+          "start_time": "3 PM",
+          "end_time": "4 PM",
+          "start_iso": "2026-12-09T15:00:00",
+          "end_iso": "2026-12-09T16:00:00",
+          "location": "My Zoom Room:",
+          "category": "default",
+          "color": "var(--text-secondary)",
           "top_percent": 66.7,
           "height_percent": 6.7
         }
@@ -380,54 +380,6 @@
       "title": "MANDATORIES",
       "start_time": "5:30 AM",
       "end_time": "7 AM",
-      "start_iso": "2026-12-08T05:30:00",
-      "end_iso": "2026-12-08T07:00:00",
-      "location": null,
-      "category": "personal",
-      "color": "var(--accent-sage)",
-      "top_percent": 3.3,
-      "height_percent": 10.0,
-      "date": "2026-12-08",
-      "display_date": "Tue, Dec 08",
-      "days_until": 1
-    },
-    {
-      "id": "3ep2oshnbsoupuvhdtjl",
-      "title": "FCC",
-      "start_time": "2:45 PM",
-      "end_time": "6:15 PM",
-      "start_iso": "2026-12-08T14:45:00",
-      "end_iso": "2026-12-08T18:15:00",
-      "location": null,
-      "category": "default",
-      "color": "var(--text-secondary)",
-      "top_percent": 65.0,
-      "height_percent": 23.3,
-      "date": "2026-12-08",
-      "display_date": "Tue, Dec 08",
-      "days_until": 1
-    },
-    {
-      "id": "73hn56b9fne1i455tst3",
-      "title": "Wellness PSI: Counseling - Zoom Link Included",
-      "start_time": "5 PM",
-      "end_time": "6 PM",
-      "start_iso": "2026-12-08T17:00:00",
-      "end_iso": "2026-12-08T18:00:00",
-      "location": "https://us02web.zoom.us/j/9876058380?pwd=ZTJQTjI3QWo4UVhsMm5QYUtTL0Rydz09",
-      "category": "default",
-      "color": "var(--text-secondary)",
-      "top_percent": 80.0,
-      "height_percent": 6.7,
-      "date": "2026-12-08",
-      "display_date": "Tue, Dec 08",
-      "days_until": 1
-    },
-    {
-      "id": "4vv5mirtsid1h5l6dhq9",
-      "title": "MANDATORIES",
-      "start_time": "5:30 AM",
-      "end_time": "7 AM",
       "start_iso": "2026-12-09T05:30:00",
       "end_iso": "2026-12-09T07:00:00",
       "location": null,
@@ -437,7 +389,7 @@
       "height_percent": 10.0,
       "date": "2026-12-09",
       "display_date": "Wed, Dec 09",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "039n05qo839m5lavdkfc",
@@ -453,7 +405,7 @@
       "height_percent": 6.7,
       "date": "2026-12-09",
       "display_date": "Wed, Dec 09",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "040000008200E00074C5",
@@ -469,7 +421,7 @@
       "height_percent": 4,
       "date": "2026-12-09",
       "display_date": "Wed, Dec 09",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "040000008200E00074C5",
@@ -485,7 +437,7 @@
       "height_percent": 6.7,
       "date": "2026-12-09",
       "display_date": "Wed, Dec 09",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "3a1kata1mdt9krmkc1ld",
@@ -501,7 +453,7 @@
       "height_percent": 13.3,
       "date": "2026-12-09",
       "display_date": "Wed, Dec 09",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "3u9h96k3v4urkq56vr4i",
@@ -517,7 +469,23 @@
       "height_percent": 11.7,
       "date": "2026-12-09",
       "display_date": "Wed, Dec 09",
-      "days_until": 2
+      "days_until": 1
+    },
+    {
+      "id": "72h81rsriog1r7d2eb8g",
+      "title": "NIMH Grant meeting",
+      "start_time": "3 PM",
+      "end_time": "4 PM",
+      "start_iso": "2026-12-09T15:00:00",
+      "end_iso": "2026-12-09T16:00:00",
+      "location": null,
+      "category": "meeting",
+      "color": "var(--accent-gold)",
+      "top_percent": 66.7,
+      "height_percent": 6.7,
+      "date": "2026-12-09",
+      "display_date": "Wed, Dec 09",
+      "days_until": 1
     },
     {
       "id": "040000008200E00074C5",
@@ -533,6 +501,38 @@
       "height_percent": 6.7,
       "date": "2026-12-09",
       "display_date": "Wed, Dec 09",
+      "days_until": 1
+    },
+    {
+      "id": "4vv5mirtsid1h5l6dhq9",
+      "title": "MANDATORIES",
+      "start_time": "5:30 AM",
+      "end_time": "7 AM",
+      "start_iso": "2026-12-10T05:30:00",
+      "end_iso": "2026-12-10T07:00:00",
+      "location": null,
+      "category": "personal",
+      "color": "var(--accent-sage)",
+      "top_percent": 3.3,
+      "height_percent": 10.0,
+      "date": "2026-12-10",
+      "display_date": "Thu, Dec 10",
+      "days_until": 2
+    },
+    {
+      "id": "040000008200E00074C5",
+      "title": "supervision",
+      "start_time": "12 PM",
+      "end_time": "1 PM",
+      "start_iso": "2026-12-10T12:00:00",
+      "end_iso": "2026-12-10T13:00:00",
+      "location": null,
+      "category": "meeting",
+      "color": "var(--accent-gold)",
+      "top_percent": 46.7,
+      "height_percent": 6.7,
+      "date": "2026-12-10",
+      "display_date": "Thu, Dec 10",
       "days_until": 2
     }
   ]
