@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T10:55:20.979611-07:00",
+    "generated_at": "2026-12-07T22:54:47.364206-07:00",
     "timezone": "America/Phoenix",
     "range_start": "2026-12-07",
     "range_end": "2027-01-06",
-    "total_events": 854,
+    "total_events": 855,
     "calendars_synced": 2
   },
   "today": {
@@ -229,19 +229,6 @@
           "height_percent": 11.7
         },
         {
-          "id": "72h81rsriog1r7d2eb8g",
-          "title": "NIMH Grant meeting",
-          "start_time": "3 PM",
-          "end_time": "4 PM",
-          "start_iso": "2026-12-09T15:00:00",
-          "end_iso": "2026-12-09T16:00:00",
-          "location": null,
-          "category": "meeting",
-          "color": "var(--accent-gold)",
-          "top_percent": 66.7,
-          "height_percent": 6.7
-        },
-        {
           "id": "040000008200E00074C5",
           "title": "NIMH Grant",
           "start_time": "3 PM",
@@ -251,6 +238,19 @@
           "location": "My Zoom Room:",
           "category": "default",
           "color": "var(--text-secondary)",
+          "top_percent": 66.7,
+          "height_percent": 6.7
+        },
+        {
+          "id": "72h81rsriog1r7d2eb8g",
+          "title": "NIMH Grant meeting",
+          "start_time": "3 PM",
+          "end_time": "4 PM",
+          "start_iso": "2026-12-09T15:00:00",
+          "end_iso": "2026-12-09T16:00:00",
+          "location": null,
+          "category": "meeting",
+          "color": "var(--accent-gold)",
           "top_percent": 66.7,
           "height_percent": 6.7
         }
@@ -520,15 +520,15 @@
       "days_until": 2
     },
     {
-      "id": "72h81rsriog1r7d2eb8g",
-      "title": "NIMH Grant meeting",
+      "id": "040000008200E00074C5",
+      "title": "NIMH Grant",
       "start_time": "3 PM",
       "end_time": "4 PM",
       "start_iso": "2026-12-09T15:00:00",
       "end_iso": "2026-12-09T16:00:00",
-      "location": null,
-      "category": "meeting",
-      "color": "var(--accent-gold)",
+      "location": "My Zoom Room:",
+      "category": "default",
+      "color": "var(--text-secondary)",
       "top_percent": 66.7,
       "height_percent": 6.7,
       "date": "2026-12-09",
