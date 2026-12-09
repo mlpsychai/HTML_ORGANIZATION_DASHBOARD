@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T10:27:55.769207-07:00",
+    "generated_at": "2026-12-08T20:03:18.718507-07:00",
     "timezone": "America/Phoenix",
     "range_start": "2026-12-07",
     "range_end": "2027-01-07",
@@ -229,19 +229,6 @@
           "height_percent": 11.7
         },
         {
-          "id": "72h81rsriog1r7d2eb8g",
-          "title": "NIMH Grant meeting",
-          "start_time": "3 PM",
-          "end_time": "4 PM",
-          "start_iso": "2026-12-09T15:00:00",
-          "end_iso": "2026-12-09T16:00:00",
-          "location": null,
-          "category": "meeting",
-          "color": "var(--accent-gold)",
-          "top_percent": 66.7,
-          "height_percent": 6.7
-        },
-        {
           "id": "040000008200E00074C5",
           "title": "NIMH Grant",
           "start_time": "3 PM",
@@ -251,6 +238,19 @@
           "location": "My Zoom Room:",
           "category": "default",
           "color": "var(--text-secondary)",
+          "top_percent": 66.7,
+          "height_percent": 6.7
+        },
+        {
+          "id": "72h81rsriog1r7d2eb8g",
+          "title": "NIMH Grant meeting",
+          "start_time": "3 PM",
+          "end_time": "4 PM",
+          "start_iso": "2026-12-09T15:00:00",
+          "end_iso": "2026-12-09T16:00:00",
+          "location": null,
+          "category": "meeting",
+          "color": "var(--accent-gold)",
           "top_percent": 66.7,
           "height_percent": 6.7
         }
@@ -472,22 +472,6 @@
       "days_until": 1
     },
     {
-      "id": "72h81rsriog1r7d2eb8g",
-      "title": "NIMH Grant meeting",
-      "start_time": "3 PM",
-      "end_time": "4 PM",
-      "start_iso": "2026-12-09T15:00:00",
-      "end_iso": "2026-12-09T16:00:00",
-      "location": null,
-      "category": "meeting",
-      "color": "var(--accent-gold)",
-      "top_percent": 66.7,
-      "height_percent": 6.7,
-      "date": "2026-12-09",
-      "display_date": "Wed, Dec 09",
-      "days_until": 1
-    },
-    {
       "id": "040000008200E00074C5",
       "title": "NIMH Grant",
       "start_time": "3 PM",
@@ -497,6 +481,22 @@
       "location": "My Zoom Room:",
       "category": "default",
       "color": "var(--text-secondary)",
+      "top_percent": 66.7,
+      "height_percent": 6.7,
+      "date": "2026-12-09",
+      "display_date": "Wed, Dec 09",
+      "days_until": 1
+    },
+    {
+      "id": "72h81rsriog1r7d2eb8g",
+      "title": "NIMH Grant meeting",
+      "start_time": "3 PM",
+      "end_time": "4 PM",
+      "start_iso": "2026-12-09T15:00:00",
+      "end_iso": "2026-12-09T16:00:00",
+      "location": null,
+      "category": "meeting",
+      "color": "var(--accent-gold)",
       "top_percent": 66.7,
       "height_percent": 6.7,
       "date": "2026-12-09",
