@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T03:52:57.842372-07:00",
+    "generated_at": "2026-12-13T19:56:46.882558-07:00",
     "timezone": "America/Phoenix",
     "range_start": "2026-12-07",
     "range_end": "2027-01-12",
@@ -32,19 +32,6 @@
           "height_percent": 10.0
         },
         {
-          "id": "610rl3m6tafnqkmgpd60",
-          "title": "Call NAU registrar",
-          "start_time": "8 AM",
-          "end_time": "9 AM",
-          "start_iso": "2026-12-07T08:00:00",
-          "end_iso": "2026-12-07T09:00:00",
-          "location": null,
-          "category": "default",
-          "color": "var(--text-secondary)",
-          "top_percent": 20.0,
-          "height_percent": 6.7
-        },
-        {
           "id": "7li5vjvkc7oal3dgjt8l",
           "title": "CHC w/ Sherri",
           "start_time": "8 AM",
@@ -56,6 +43,19 @@
           "color": "var(--accent-teal)",
           "top_percent": 20.0,
           "height_percent": 46.7
+        },
+        {
+          "id": "610rl3m6tafnqkmgpd60",
+          "title": "Call NAU registrar",
+          "start_time": "8 AM",
+          "end_time": "9 AM",
+          "start_iso": "2026-12-07T08:00:00",
+          "end_iso": "2026-12-07T09:00:00",
+          "location": null,
+          "category": "default",
+          "color": "var(--text-secondary)",
+          "top_percent": 20.0,
+          "height_percent": 6.7
         }
       ]
     },
@@ -189,19 +189,6 @@
           "height_percent": 11.7
         },
         {
-          "id": "040000008200E00074C5",
-          "title": "NIMH Grant",
-          "start_time": "3 PM",
-          "end_time": "4 PM",
-          "start_iso": "2026-12-09T15:00:00",
-          "end_iso": "2026-12-09T16:00:00",
-          "location": "My Zoom Room:",
-          "category": "default",
-          "color": "var(--text-secondary)",
-          "top_percent": 66.7,
-          "height_percent": 6.7
-        },
-        {
           "id": "72h81rsriog1r7d2eb8g",
           "title": "NIMH Grant meeting",
           "start_time": "3 PM",
@@ -211,6 +198,19 @@
           "location": null,
           "category": "meeting",
           "color": "var(--accent-gold)",
+          "top_percent": 66.7,
+          "height_percent": 6.7
+        },
+        {
+          "id": "040000008200E00074C5",
+          "title": "NIMH Grant",
+          "start_time": "3 PM",
+          "end_time": "4 PM",
+          "start_iso": "2026-12-09T15:00:00",
+          "end_iso": "2026-12-09T16:00:00",
+          "location": "My Zoom Room:",
+          "category": "default",
+          "color": "var(--text-secondary)",
           "top_percent": 66.7,
           "height_percent": 6.7
         }
