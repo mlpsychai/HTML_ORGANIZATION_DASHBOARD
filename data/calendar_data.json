@@ -1,36 +1,23 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T16:56:17.937567-07:00",
+    "generated_at": "2026-12-15T10:56:33.259234-07:00",
     "timezone": "America/Phoenix",
     "range_start": "2026-12-14",
-    "range_end": "2027-01-13",
-    "total_events": 859,
+    "range_end": "2027-01-14",
+    "total_events": 862,
     "calendars_synced": 2
   },
   "today": {
-    "date": "2026-12-14",
-    "display_date": "Monday, December 14",
+    "date": "2026-12-15",
+    "display_date": "Tuesday, December 15",
     "events": [
-      {
-        "id": "32eqlrinje2nm7jgaqk5",
-        "title": "606 starts today",
-        "start_time": "4:30 AM",
-        "end_time": "5:30 AM",
-        "start_iso": "2026-12-14T04:30:00",
-        "end_iso": "2026-12-14T05:30:00",
-        "location": null,
-        "category": "default",
-        "color": "var(--text-secondary)",
-        "top_percent": 0,
-        "height_percent": 4
-      },
       {
         "id": "4vv5mirtsid1h5l6dhq9",
         "title": "MANDATORIES",
         "start_time": "5:30 AM",
         "end_time": "7 AM",
-        "start_iso": "2026-12-14T05:30:00",
-        "end_iso": "2026-12-14T07:00:00",
+        "start_iso": "2026-12-15T05:30:00",
+        "end_iso": "2026-12-15T07:00:00",
         "location": null,
         "category": "personal",
         "color": "var(--accent-sage)",
@@ -38,17 +25,30 @@
         "height_percent": 10.0
       },
       {
-        "id": "7li5vjvkc7oal3dgjt8l",
-        "title": "CHC w/ Sherri",
-        "start_time": "8 AM",
-        "end_time": "3 PM",
-        "start_iso": "2026-12-14T08:00:00",
-        "end_iso": "2026-12-14T15:00:00",
+        "id": "3ep2oshnbsoupuvhdtjl",
+        "title": "FCC",
+        "start_time": "2:45 PM",
+        "end_time": "6:15 PM",
+        "start_iso": "2026-12-15T14:45:00",
+        "end_iso": "2026-12-15T18:15:00",
         "location": null,
-        "category": "clinical",
-        "color": "var(--accent-teal)",
-        "top_percent": 20.0,
-        "height_percent": 46.7
+        "category": "default",
+        "color": "var(--text-secondary)",
+        "top_percent": 65.0,
+        "height_percent": 23.3
+      },
+      {
+        "id": "73hn56b9fne1i455tst3",
+        "title": "Wellness PSI: Counseling - Zoom Link Included",
+        "start_time": "5 PM",
+        "end_time": "6 PM",
+        "start_iso": "2026-12-15T17:00:00",
+        "end_iso": "2026-12-15T18:00:00",
+        "location": "https://us02web.zoom.us/j/9876058380?pwd=ZTJQTjI3QWo4UVhsMm5QYUtTL0Rydz09",
+        "category": "default",
+        "color": "var(--text-secondary)",
+        "top_percent": 80.0,
+        "height_percent": 6.7
       }
     ]
   },
@@ -56,7 +56,7 @@
     "monday": {
       "date": "2026-12-14",
       "display_date": "Dec 14",
-      "is_today": true,
+      "is_today": false,
       "events": [
         {
           "id": "32eqlrinje2nm7jgaqk5",
@@ -102,7 +102,7 @@
     "tuesday": {
       "date": "2026-12-15",
       "display_date": "Dec 15",
-      "is_today": false,
+      "is_today": true,
       "events": [
         {
           "id": "4vv5mirtsid1h5l6dhq9",
@@ -315,54 +315,6 @@
       "title": "MANDATORIES",
       "start_time": "5:30 AM",
       "end_time": "7 AM",
-      "start_iso": "2026-12-15T05:30:00",
-      "end_iso": "2026-12-15T07:00:00",
-      "location": null,
-      "category": "personal",
-      "color": "var(--accent-sage)",
-      "top_percent": 3.3,
-      "height_percent": 10.0,
-      "date": "2026-12-15",
-      "display_date": "Tue, Dec 15",
-      "days_until": 1
-    },
-    {
-      "id": "3ep2oshnbsoupuvhdtjl",
-      "title": "FCC",
-      "start_time": "2:45 PM",
-      "end_time": "6:15 PM",
-      "start_iso": "2026-12-15T14:45:00",
-      "end_iso": "2026-12-15T18:15:00",
-      "location": null,
-      "category": "default",
-      "color": "var(--text-secondary)",
-      "top_percent": 65.0,
-      "height_percent": 23.3,
-      "date": "2026-12-15",
-      "display_date": "Tue, Dec 15",
-      "days_until": 1
-    },
-    {
-      "id": "73hn56b9fne1i455tst3",
-      "title": "Wellness PSI: Counseling - Zoom Link Included",
-      "start_time": "5 PM",
-      "end_time": "6 PM",
-      "start_iso": "2026-12-15T17:00:00",
-      "end_iso": "2026-12-15T18:00:00",
-      "location": "https://us02web.zoom.us/j/9876058380?pwd=ZTJQTjI3QWo4UVhsMm5QYUtTL0Rydz09",
-      "category": "default",
-      "color": "var(--text-secondary)",
-      "top_percent": 80.0,
-      "height_percent": 6.7,
-      "date": "2026-12-15",
-      "display_date": "Tue, Dec 15",
-      "days_until": 1
-    },
-    {
-      "id": "4vv5mirtsid1h5l6dhq9",
-      "title": "MANDATORIES",
-      "start_time": "5:30 AM",
-      "end_time": "7 AM",
       "start_iso": "2026-12-16T05:30:00",
       "end_iso": "2026-12-16T07:00:00",
       "location": null,
@@ -372,7 +324,7 @@
       "height_percent": 10.0,
       "date": "2026-12-16",
       "display_date": "Wed, Dec 16",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "039n05qo839m5lavdkfc",
@@ -388,7 +340,7 @@
       "height_percent": 6.7,
       "date": "2026-12-16",
       "display_date": "Wed, Dec 16",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "040000008200E00074C5",
@@ -404,7 +356,7 @@
       "height_percent": 6.7,
       "date": "2026-12-16",
       "display_date": "Wed, Dec 16",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "3u9h96k3v4urkq56vr4i",
@@ -420,7 +372,7 @@
       "height_percent": 11.7,
       "date": "2026-12-16",
       "display_date": "Wed, Dec 16",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "4vv5mirtsid1h5l6dhq9",
@@ -436,7 +388,7 @@
       "height_percent": 10.0,
       "date": "2026-12-17",
       "display_date": "Thu, Dec 17",
-      "days_until": 3
+      "days_until": 2
     },
     {
       "id": "040000008200E00074C5",
@@ -452,7 +404,7 @@
       "height_percent": 6.7,
       "date": "2026-12-17",
       "display_date": "Thu, Dec 17",
-      "days_until": 3
+      "days_until": 2
     },
     {
       "id": "209a0cc17q0c191306f7",
@@ -468,6 +420,54 @@
       "height_percent": 23.3,
       "date": "2026-12-17",
       "display_date": "Thu, Dec 17",
+      "days_until": 2
+    },
+    {
+      "id": "4vv5mirtsid1h5l6dhq9",
+      "title": "MANDATORIES",
+      "start_time": "5:30 AM",
+      "end_time": "7 AM",
+      "start_iso": "2026-12-18T05:30:00",
+      "end_iso": "2026-12-18T07:00:00",
+      "location": null,
+      "category": "personal",
+      "color": "var(--accent-sage)",
+      "top_percent": 3.3,
+      "height_percent": 10.0,
+      "date": "2026-12-18",
+      "display_date": "Fri, Dec 18",
+      "days_until": 3
+    },
+    {
+      "id": "46lrou042l6mti14fjgn",
+      "title": "FCC",
+      "start_time": "1:45 PM",
+      "end_time": "5:15 PM",
+      "start_iso": "2026-12-18T13:45:00",
+      "end_iso": "2026-12-18T17:15:00",
+      "location": null,
+      "category": "default",
+      "color": "var(--text-secondary)",
+      "top_percent": 58.3,
+      "height_percent": 23.3,
+      "date": "2026-12-18",
+      "display_date": "Fri, Dec 18",
+      "days_until": 3
+    },
+    {
+      "id": "p51ir1veck9o3c983c10",
+      "title": "CLIENT SESSION: ST",
+      "start_time": "2 PM",
+      "end_time": "3 PM",
+      "start_iso": "2026-12-18T14:00:00",
+      "end_iso": "2026-12-18T15:00:00",
+      "location": null,
+      "category": "clinical",
+      "color": "var(--accent-teal)",
+      "top_percent": 60.0,
+      "height_percent": 6.7,
+      "date": "2026-12-18",
+      "display_date": "Fri, Dec 18",
       "days_until": 3
     }
   ]
