@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T01:18:23.700526-07:00",
+    "generated_at": "2026-12-16T13:36:37.475463-07:00",
     "timezone": "America/Phoenix",
     "range_start": "2026-12-14",
     "range_end": "2027-01-15",
-    "total_events": 865,
+    "total_events": 861,
     "calendars_synced": 2
   },
   "today": {
@@ -49,19 +49,6 @@
         "color": "var(--accent-gold)",
         "top_percent": 40.0,
         "height_percent": 6.7
-      },
-      {
-        "id": "3u9h96k3v4urkq56vr4i",
-        "title": "EPS 621 - Marriage\\, Family\\, and Relationship Counseling",
-        "start_time": "12:45 PM",
-        "end_time": "2:30 PM",
-        "start_iso": "2026-12-16T12:45:00",
-        "end_iso": "2026-12-16T14:30:00",
-        "location": null,
-        "category": "class",
-        "color": "var(--text-muted)",
-        "top_percent": 51.7,
-        "height_percent": 11.7
       }
     ]
   },
@@ -201,19 +188,6 @@
           "color": "var(--accent-gold)",
           "top_percent": 40.0,
           "height_percent": 6.7
-        },
-        {
-          "id": "3u9h96k3v4urkq56vr4i",
-          "title": "EPS 621 - Marriage\\, Family\\, and Relationship Counseling",
-          "start_time": "12:45 PM",
-          "end_time": "2:30 PM",
-          "start_iso": "2026-12-16T12:45:00",
-          "end_iso": "2026-12-16T14:30:00",
-          "location": null,
-          "category": "class",
-          "color": "var(--text-muted)",
-          "top_percent": 51.7,
-          "height_percent": 11.7
         }
       ]
     },
