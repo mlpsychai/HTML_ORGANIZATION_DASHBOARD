@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T21:54:27.046111-07:00",
+    "generated_at": "2026-12-22T06:12:17.338398-07:00",
     "timezone": "America/Phoenix",
     "range_start": "2026-12-21",
-    "range_end": "2027-01-20",
-    "total_events": 836,
+    "range_end": "2027-01-21",
+    "total_events": 838,
     "calendars_synced": 2
   },
   "today": {
-    "date": "2026-12-21",
-    "display_date": "Monday, December 21",
+    "date": "2026-12-22",
+    "display_date": "Tuesday, December 22",
     "events": [
       {
         "id": "4vv5mirtsid1h5l6dhq9",
         "title": "MANDATORIES",
         "start_time": "5:30 AM",
         "end_time": "7 AM",
-        "start_iso": "2026-12-21T05:30:00",
-        "end_iso": "2026-12-21T07:00:00",
+        "start_iso": "2026-12-22T05:30:00",
+        "end_iso": "2026-12-22T07:00:00",
         "location": null,
         "category": "personal",
         "color": "var(--accent-sage)",
@@ -25,17 +25,17 @@
         "height_percent": 10.0
       },
       {
-        "id": "7li5vjvkc7oal3dgjt8l",
-        "title": "CHC w/ Sherri",
-        "start_time": "8 AM",
-        "end_time": "3 PM",
-        "start_iso": "2026-12-21T08:00:00",
-        "end_iso": "2026-12-21T15:00:00",
-        "location": null,
-        "category": "clinical",
-        "color": "var(--accent-teal)",
-        "top_percent": 20.0,
-        "height_percent": 46.7
+        "id": "73hn56b9fne1i455tst3",
+        "title": "Wellness PSI: Counseling - Zoom Link Included",
+        "start_time": "5 PM",
+        "end_time": "6 PM",
+        "start_iso": "2026-12-22T17:00:00",
+        "end_iso": "2026-12-22T18:00:00",
+        "location": "https://us02web.zoom.us/j/9876058380?pwd=ZTJQTjI3QWo4UVhsMm5QYUtTL0Rydz09",
+        "category": "default",
+        "color": "var(--text-secondary)",
+        "top_percent": 80.0,
+        "height_percent": 6.7
       }
     ]
   },
@@ -43,7 +43,7 @@
     "monday": {
       "date": "2026-12-21",
       "display_date": "Dec 21",
-      "is_today": true,
+      "is_today": false,
       "events": [
         {
           "id": "4vv5mirtsid1h5l6dhq9",
@@ -76,7 +76,7 @@
     "tuesday": {
       "date": "2026-12-22",
       "display_date": "Dec 22",
-      "is_today": false,
+      "is_today": true,
       "events": [
         {
           "id": "4vv5mirtsid1h5l6dhq9",
@@ -251,38 +251,6 @@
       "title": "MANDATORIES",
       "start_time": "5:30 AM",
       "end_time": "7 AM",
-      "start_iso": "2026-12-22T05:30:00",
-      "end_iso": "2026-12-22T07:00:00",
-      "location": null,
-      "category": "personal",
-      "color": "var(--accent-sage)",
-      "top_percent": 3.3,
-      "height_percent": 10.0,
-      "date": "2026-12-22",
-      "display_date": "Tue, Dec 22",
-      "days_until": 1
-    },
-    {
-      "id": "73hn56b9fne1i455tst3",
-      "title": "Wellness PSI: Counseling - Zoom Link Included",
-      "start_time": "5 PM",
-      "end_time": "6 PM",
-      "start_iso": "2026-12-22T17:00:00",
-      "end_iso": "2026-12-22T18:00:00",
-      "location": "https://us02web.zoom.us/j/9876058380?pwd=ZTJQTjI3QWo4UVhsMm5QYUtTL0Rydz09",
-      "category": "default",
-      "color": "var(--text-secondary)",
-      "top_percent": 80.0,
-      "height_percent": 6.7,
-      "date": "2026-12-22",
-      "display_date": "Tue, Dec 22",
-      "days_until": 1
-    },
-    {
-      "id": "4vv5mirtsid1h5l6dhq9",
-      "title": "MANDATORIES",
-      "start_time": "5:30 AM",
-      "end_time": "7 AM",
       "start_iso": "2026-12-23T05:30:00",
       "end_iso": "2026-12-23T07:00:00",
       "location": null,
@@ -292,7 +260,7 @@
       "height_percent": 10.0,
       "date": "2026-12-23",
       "display_date": "Wed, Dec 23",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "039n05qo839m5lavdkfc",
@@ -308,7 +276,7 @@
       "height_percent": 6.7,
       "date": "2026-12-23",
       "display_date": "Wed, Dec 23",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "040000008200E00074C5",
@@ -324,7 +292,7 @@
       "height_percent": 6.7,
       "date": "2026-12-23",
       "display_date": "Wed, Dec 23",
-      "days_until": 2
+      "days_until": 1
     },
     {
       "id": "4vv5mirtsid1h5l6dhq9",
@@ -340,7 +308,7 @@
       "height_percent": 10.0,
       "date": "2026-12-24",
       "display_date": "Thu, Dec 24",
-      "days_until": 3
+      "days_until": 2
     },
     {
       "id": "040000008200E00074C5",
@@ -356,7 +324,7 @@
       "height_percent": 6.7,
       "date": "2026-12-24",
       "display_date": "Thu, Dec 24",
-      "days_until": 3
+      "days_until": 2
     },
     {
       "id": "4vv5mirtsid1h5l6dhq9",
@@ -372,7 +340,7 @@
       "height_percent": 10.0,
       "date": "2026-12-25",
       "display_date": "Fri, Dec 25",
-      "days_until": 4
+      "days_until": 3
     },
     {
       "id": "p51ir1veck9o3c983c10",
@@ -388,7 +356,7 @@
       "height_percent": 6.7,
       "date": "2026-12-25",
       "display_date": "Fri, Dec 25",
-      "days_until": 4
+      "days_until": 3
     },
     {
       "id": "42vuebu5gpj3kc6iv8jb",
@@ -404,7 +372,39 @@
       "height_percent": 6.7,
       "date": "2026-12-27",
       "display_date": "Sun, Dec 27",
+      "days_until": 5
+    },
+    {
+      "id": "4vv5mirtsid1h5l6dhq9",
+      "title": "MANDATORIES",
+      "start_time": "5:30 AM",
+      "end_time": "7 AM",
+      "start_iso": "2026-12-28T05:30:00",
+      "end_iso": "2026-12-28T07:00:00",
+      "location": null,
+      "category": "personal",
+      "color": "var(--accent-sage)",
+      "top_percent": 3.3,
+      "height_percent": 10.0,
+      "date": "2026-12-28",
+      "display_date": "Mon, Dec 28",
       "days_until": 6
+    },
+    {
+      "id": "4vv5mirtsid1h5l6dhq9",
+      "title": "MANDATORIES",
+      "start_time": "5:30 AM",
+      "end_time": "7 AM",
+      "start_iso": "2026-12-29T05:30:00",
+      "end_iso": "2026-12-29T07:00:00",
+      "location": null,
+      "category": "personal",
+      "color": "var(--accent-sage)",
+      "top_percent": 3.3,
+      "height_percent": 10.0,
+      "date": "2026-12-29",
+      "display_date": "Tue, Dec 29",
+      "days_until": 7
     }
   ]
 }
