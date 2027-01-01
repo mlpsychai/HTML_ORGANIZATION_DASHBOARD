@@ -1,41 +1,28 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T21:42:01.076755-07:00",
+    "generated_at": "2027-01-01T07:12:00.943590-07:00",
     "timezone": "America/Phoenix",
     "range_start": "2026-12-28",
-    "range_end": "2027-01-30",
+    "range_end": "2027-01-31",
     "total_events": 839,
     "calendars_synced": 2
   },
   "today": {
-    "date": "2026-12-31",
-    "display_date": "Thursday, December 31",
+    "date": "2027-01-01",
+    "display_date": "Friday, January 01",
     "events": [
       {
         "id": "4vv5mirtsid1h5l6dhq9",
         "title": "MANDATORIES",
         "start_time": "5:30 AM",
         "end_time": "7 AM",
-        "start_iso": "2026-12-31T05:30:00",
-        "end_iso": "2026-12-31T07:00:00",
+        "start_iso": "2027-01-01T05:30:00",
+        "end_iso": "2027-01-01T07:00:00",
         "location": null,
         "category": "personal",
         "color": "var(--accent-sage)",
         "top_percent": 3.3,
         "height_percent": 10.0
-      },
-      {
-        "id": "040000008200E00074C5",
-        "title": "supervision",
-        "start_time": "12 PM",
-        "end_time": "1 PM",
-        "start_iso": "2026-12-31T12:00:00",
-        "end_iso": "2026-12-31T13:00:00",
-        "location": null,
-        "category": "meeting",
-        "color": "var(--accent-gold)",
-        "top_percent": 46.7,
-        "height_percent": 6.7
       }
     ]
   },
@@ -129,7 +116,7 @@
     "thursday": {
       "date": "2026-12-31",
       "display_date": "Dec 31",
-      "is_today": true,
+      "is_today": false,
       "events": [
         {
           "id": "4vv5mirtsid1h5l6dhq9",
@@ -162,7 +149,7 @@
     "friday": {
       "date": "2027-01-01",
       "display_date": "Jan 01",
-      "is_today": false,
+      "is_today": true,
       "events": [
         {
           "id": "4vv5mirtsid1h5l6dhq9",
@@ -208,22 +195,6 @@
   },
   "upcoming": [
     {
-      "id": "4vv5mirtsid1h5l6dhq9",
-      "title": "MANDATORIES",
-      "start_time": "5:30 AM",
-      "end_time": "7 AM",
-      "start_iso": "2027-01-01T05:30:00",
-      "end_iso": "2027-01-01T07:00:00",
-      "location": null,
-      "category": "personal",
-      "color": "var(--accent-sage)",
-      "top_percent": 3.3,
-      "height_percent": 10.0,
-      "date": "2027-01-01",
-      "display_date": "Fri, Jan 01",
-      "days_until": 1
-    },
-    {
       "id": "1hdhp2qmkqc6ja2v0hbv",
       "title": "IRIS BIP due",
       "start_time": "12:30 PM",
@@ -237,7 +208,7 @@
       "height_percent": 6.7,
       "date": "2027-01-03",
       "display_date": "Sun, Jan 03",
-      "days_until": 3
+      "days_until": 2
     },
     {
       "id": "4vv5mirtsid1h5l6dhq9",
@@ -253,7 +224,7 @@
       "height_percent": 10.0,
       "date": "2027-01-04",
       "display_date": "Mon, Jan 04",
-      "days_until": 4
+      "days_until": 3
     },
     {
       "id": "4vv5mirtsid1h5l6dhq9",
@@ -269,7 +240,7 @@
       "height_percent": 10.0,
       "date": "2027-01-05",
       "display_date": "Tue, Jan 05",
-      "days_until": 5
+      "days_until": 4
     },
     {
       "id": "1f1jm1o2m90sc6n5obgv",
@@ -285,7 +256,7 @@
       "height_percent": 6.7,
       "date": "2027-01-05",
       "display_date": "Tue, Jan 05",
-      "days_until": 5
+      "days_until": 4
     },
     {
       "id": "73hn56b9fne1i455tst3",
@@ -301,7 +272,7 @@
       "height_percent": 6.7,
       "date": "2027-01-05",
       "display_date": "Tue, Jan 05",
-      "days_until": 5
+      "days_until": 4
     },
     {
       "id": "4vv5mirtsid1h5l6dhq9",
@@ -317,7 +288,7 @@
       "height_percent": 10.0,
       "date": "2027-01-06",
       "display_date": "Wed, Jan 06",
-      "days_until": 6
+      "days_until": 5
     },
     {
       "id": "040000008200E00074C5",
@@ -333,7 +304,7 @@
       "height_percent": 6.7,
       "date": "2027-01-06",
       "display_date": "Wed, Jan 06",
-      "days_until": 6
+      "days_until": 5
     },
     {
       "id": "4vv5mirtsid1h5l6dhq9",
@@ -349,7 +320,7 @@
       "height_percent": 10.0,
       "date": "2027-01-07",
       "display_date": "Thu, Jan 07",
-      "days_until": 7
+      "days_until": 6
     },
     {
       "id": "040000008200E00074C5",
@@ -365,6 +336,22 @@
       "height_percent": 6.7,
       "date": "2027-01-07",
       "display_date": "Thu, Jan 07",
+      "days_until": 6
+    },
+    {
+      "id": "4vv5mirtsid1h5l6dhq9",
+      "title": "MANDATORIES",
+      "start_time": "5:30 AM",
+      "end_time": "7 AM",
+      "start_iso": "2027-01-08T05:30:00",
+      "end_iso": "2027-01-08T07:00:00",
+      "location": null,
+      "category": "personal",
+      "color": "var(--accent-sage)",
+      "top_percent": 3.3,
+      "height_percent": 10.0,
+      "date": "2027-01-08",
+      "display_date": "Fri, Jan 08",
       "days_until": 7
     }
   ]
